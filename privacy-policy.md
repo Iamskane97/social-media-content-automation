@@ -1,4 +1,4 @@
-Privacy Policy — Social Media Content Automation
+index.md — Social Media Content Automation
 
 Last updated: August 21, 2026
 
@@ -63,8 +63,3 @@ This Privacy Policy may be updated when the App's functionality or data practice
 10. Contact
 
 For questions, privacy requests, or data deletion requests, please contact: **[tabatshedrackofficial@gmail.com](mailto:tabatshedrackofficial@gmail.com)**
-
-
-For questions, privacy requests, or data deletion requests, please contact:
-
-[Your Meta App Contact Email]
