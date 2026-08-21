@@ -2,7 +2,7 @@ index.md — Social Media Content Automation
 
 Last updated: August 21, 2026
 
-Privacy Policy
+index.md
 
 This Privacy Policy explains how Social Media Content Automation ("the App") handles information when it is used to create and publish content to Instagram.
 
